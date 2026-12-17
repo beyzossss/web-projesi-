@@ -9,8 +9,7 @@
 
 - 📫 Bana nasıl ulaşabilirsiniz: **beyza.kiyak2011@gmail.com**
 
-<h3 align="left">Benimle bağlantı kurun:</h3>
-<p align="left">
+
 </p>
 
 <h3 align="left">Kullanılan Diller ve Araçlar:</h3>
